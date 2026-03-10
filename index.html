@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>猜數字幾A幾B</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="container">
+        <h1>猜數字（幾A幾B）</h1>
+        <p>請輸入 4 位不重複數字</p>
+
+        <div class="input-group">
+            <input type="text" id="guessInput" maxlength="4" placeholder="例如 1234" />
+            <button id="submitBtn">送出</button>
+        </div>
+
+        <button id="restartBtn">重新開始</button>
+
+        <p id="message"></p>
+
+        <ul id="history"></ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
